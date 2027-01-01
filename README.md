@@ -44,3 +44,12 @@ after the first shock.
 
 ![Loss tail](images/tail.png)
 ![Backtest](images/backtest.png)
+
+
+## Assumptions and limits
+
+- Zero drift: over short horizons it is small and its estimate is mostly noise.
+- Buy and hold over the horizon; no trading costs or liquidity effects.
+- Normal and Student-t weight every day in the window equally, so they adapt slowly.
+- The backtest covers one-day forecasts for one portfolio, not the 10-day horizon.
+- At 99%, breaches are rare, so the tests have low power.
